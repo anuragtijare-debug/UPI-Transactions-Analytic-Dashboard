@@ -107,13 +107,9 @@ Using a transaction-level dataset, I designed an **end-to-end Power BI report** 
 **[Anurag Tijare]**
 Aspiring Data Analyst | Power BI · DAX · SQL · Excel
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/
-anurag-tijare-4G
-)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anurag%20Tijare-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anurag-tijare-4G/)
 
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anuragtijar@gmail.com)
-
+📧 **Email:** [anuragtijare@gmail.com](mailto:anuragtijare@gmail.com)
 ---
 
 <div align="center">
